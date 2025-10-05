@@ -140,6 +140,8 @@ export const postProduct = createAsyncThunk(
           Authorization: `Bearer ${accessToken}`,
         },
       });
+      console.log('Product-posted response',response.data);
+      
       return response.data;
     } catch (error) {
       return rejectWithValue(error.message);

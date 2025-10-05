@@ -15,7 +15,7 @@ import ProductComponent from "./Admin/pages/product/Product.jsx";
 import PostProduct from "./Admin/pages/product/components/ProductPost.jsx";
 import ViewProduct from "./Admin/pages/product/components/ProductView.jsx";
 import AuthLayout from "./Admin/pages/auth/AuthLayout.jsx";
-import { SignIn } from "./Admin/pages/auth/Signin.jsx";
+import { SignIn } from "./Admin/pages/auth/SignIn.jsx";
 import Signup from "./Admin/pages/auth/Signup.jsx";
 import ProtectedRoute from "./Admin/pages/auth/ProtectRoutes.jsx";
 import ApproveProduct from "./Admin/pages/product/components/approveProduct/ApproveProduct.jsx";

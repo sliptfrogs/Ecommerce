@@ -1,5 +1,5 @@
 import React from 'react';
-import LineChartVisitor from '../../../components/common/charts/visitorPieChart';
+import LineChartVisitor from '../../../../Admin/components/common/charts/VisitorPieChart.jsx';
 
 const Visitor = () => {
     return (

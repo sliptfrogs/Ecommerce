@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import CustomizedList from "../sidebar/SidebarComponent";
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@mui/material";
 import AdminProfile from "./components/AdminProfile";
